@@ -12,6 +12,9 @@ const nextConfig: NextConfig = {
   },
   // Shown in the header and the About dialog (see src/lib/app-info.ts).
   env: { APP_VERSION: pkg.version },
+  experimental: {
+    agentUpgrade: 'security',
+  },
 };
 
 export default nextConfig;
