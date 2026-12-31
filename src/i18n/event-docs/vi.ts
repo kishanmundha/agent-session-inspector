@@ -81,6 +81,7 @@ export const vi: EventDocs = {
       "SQLite (opencode.db): các hàng session, message và part, mỗi hàng giữ nội dung trong một cột JSON.",
     cursor:
       "Các kho SQLite trong ~/.cursor/projects, lưu cuộc hội thoại dưới dạng hàng bubble: 1 cho người dùng, 2 cho tác tử.",
+    hexagon: "~/.agent-session-inspector/hexagon/<run-id>.json",
     hermes: "SQLite (state.db) trong ~/.hermes: các phiên và thông điệp của chúng dưới dạng hàng.",
   },
 

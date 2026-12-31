@@ -81,6 +81,7 @@ export const fr: EventDocs = {
       "SQLite (opencode.db) : lignes session, message et part, chacune gardant son contenu dans une colonne JSON.",
     cursor:
       "Bases SQLite dans ~/.cursor/projects, qui stockent la conversation sous forme de lignes bubble : 1 pour l'utilisateur, 2 pour l'agent.",
+    hexagon: "~/.agent-session-inspector/hexagon/<run-id>.json",
     hermes: "SQLite (state.db) dans ~/.hermes : les sessions et leurs messages sous forme de lignes.",
   },
 

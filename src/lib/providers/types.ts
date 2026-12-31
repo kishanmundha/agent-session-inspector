@@ -13,6 +13,7 @@ export type ProviderId =
   | "cowork"
   | "codex"
   | "opencode"
+  | "hexagon"
   | "hermes"
   | "gemini"
   | "cursor";

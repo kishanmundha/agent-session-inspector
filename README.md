@@ -225,6 +225,7 @@ only with a new one. Costs are US dollars, or `null` where no price is known.
 | Claude Cowork                 | `<Claude>/local-agent-mode-sessions`           | session descriptor    | no   |
 | OpenAI Codex CLI              | `~/.codex/sessions/YYYY/MM/DD/rollout-*.jsonl` | `session_index.jsonl` | no   |
 | OpenCode                      | `~/.local/share/opencode/opencode.db`          | `session` table       | no   |
+| Hexagon external runs         | `~/.agent-session-inspector/hexagon`           | run ID and outcome    | no   |
 | Hermes Agent                  | `~/.hermes/state.db`                           | `sessions` table      | no   |
 | Gemini CLI                    | `~/.gemini/tmp/<project>/chats/session-*`      | session summary       | no   |
 | Cursor                        | `<Cursor>/User/globalStorage/state.vscdb`      | chat name             | no   |
@@ -248,6 +249,29 @@ Three things differ from the CLIs that log every request:
   which has no tool results and is timed to the minute.
 
 Whichever directories exist on the machine show up; the rest are hidden.
+
+### Inspect a Hexagon run after a disconnect
+
+From a source checkout, copy the optional importer into a scratch directory.
+This keeps the SDK out of the app. With the local Hexagon control plane running,
+replace `RUN_ID` with one external run UUID.
+
+```sh
+work=$(mktemp -d)
+cp scripts/hexagon/{import,snapshot}.mjs "$work/"
+npm install --prefix "$work" --ignore-scripts https://github.com/NexusFox88/Hexagon/releases/download/sdk-v0.2.1/hexagon-agent-sdk-0.2.1.tgz
+node "$work/import.mjs" RUN_ID
+```
+
+Open the printed path in the inspector. A timeline ending at `agent.tool_call`
+leaves the effect unknown. If the operator later verifies the write, rerun
+the command and refresh. The title can show `run.failed · applied` when
+the worker died after the edit.
+
+The importer replaces one local snapshot at a time, up to 10,000 events.
+It keeps timestamps, structural labels and the verified outcome. It omits
+prompts, tool data, receipt IDs and custom event names. These runs have no
+token or cost breakdown. Delete the run's JSON file to remove it.
 
 ## Privacy
 

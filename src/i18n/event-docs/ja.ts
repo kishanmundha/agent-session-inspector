@@ -81,6 +81,7 @@ export const ja: EventDocs = {
       "SQLite(opencode.db)。session、message、part の行で、それぞれ内容を JSON 列に保持します。",
     cursor:
       "~/.cursor/projects の SQLite ストア。会話を bubble 行として保持し、1 がユーザー、2 がエージェントです。",
+    hexagon: "~/.agent-session-inspector/hexagon/<run-id>.json",
     hermes: "~/.hermes の SQLite(state.db)。セッションとそのメッセージを行として保持します。",
   },
 

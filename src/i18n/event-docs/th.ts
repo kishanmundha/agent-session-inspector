@@ -81,6 +81,7 @@ export const th: EventDocs = {
       "SQLite (opencode.db): แถว session, message และ part แต่ละแถวเก็บเนื้อหาในคอลัมน์ JSON",
     cursor:
       "ที่เก็บ SQLite ใน ~/.cursor/projects เก็บบทสนทนาเป็นแถว bubble: 1 สำหรับผู้ใช้ 2 สำหรับเอเจนต์",
+    hexagon: "~/.agent-session-inspector/hexagon/<run-id>.json",
     hermes: "SQLite (state.db) ใน ~/.hermes: เซสชันและข้อความของเซสชันเป็นแถว",
   },
 

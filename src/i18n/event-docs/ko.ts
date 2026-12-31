@@ -81,6 +81,7 @@ export const ko: EventDocs = {
       "SQLite(opencode.db). session, message, part 행이며 각 행은 내용을 JSON 열에 보관합니다.",
     cursor:
       "~/.cursor/projects의 SQLite 저장소. 대화를 bubble 행으로 보관하며 1은 사용자, 2는 에이전트입니다.",
+    hexagon: "~/.agent-session-inspector/hexagon/<run-id>.json",
     hermes: "~/.hermes의 SQLite(state.db). 세션과 그 메시지를 행으로 보관합니다.",
   },
 
