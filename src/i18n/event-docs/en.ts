@@ -109,6 +109,7 @@ const docs = {
       "SQLite (opencode.db): session, message and part rows, each keeping its content in a JSON column.",
     cursor:
       "SQLite stores under ~/.cursor/projects, holding the conversation as bubble rows: 1 for the user, 2 for the agent.",
+    hexagon: "~/.agent-session-inspector/hexagon/<run-id>.json",
     hermes: "SQLite (state.db) under ~/.hermes: sessions and their messages as rows.",
   } satisfies Record<ProviderId, string>,
 

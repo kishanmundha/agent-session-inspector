@@ -4,6 +4,7 @@ import { codexProvider } from "./codex";
 import { vscodeProvider } from "./vscode";
 import { coworkProvider } from "./cowork";
 import { opencodeProvider } from "./opencode";
+import { hexagonProvider } from "./hexagon";
 import { hermesProvider } from "./hermes";
 import { geminiProvider } from "./gemini";
 import { cursorProvider } from "./cursor";
@@ -54,6 +55,7 @@ export const PROVIDERS: SessionProvider[] = [
   coworkProvider,
   codexProvider,
   opencodeProvider,
+  hexagonProvider,
   hermesProvider,
   geminiProvider,
   cursorProvider,

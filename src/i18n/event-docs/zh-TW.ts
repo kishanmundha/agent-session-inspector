@@ -81,6 +81,7 @@ export const zhTW: EventDocs = {
       "SQLite（opencode.db）：session、message 和 part 列，各自把內容保存在一個 JSON 欄位中。",
     cursor:
       "位於 ~/.cursor/projects 的 SQLite 儲存區，以 bubble 列保存對話：1 代表使用者，2 代表代理程式。",
+    hexagon: "~/.agent-session-inspector/hexagon/<run-id>.json",
     hermes: "位於 ~/.hermes 的 SQLite（state.db）：工作階段及其訊息以列保存。",
   },
 

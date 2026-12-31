@@ -81,6 +81,7 @@ export const tr: EventDocs = {
       "SQLite (opencode.db): session, message ve part satırları; her biri içeriğini bir JSON sütununda tutar.",
     cursor:
       "~/.cursor/projects altındaki SQLite depoları; konuşmayı bubble satırları olarak tutar: 1 kullanıcı, 2 ajan.",
+    hexagon: "~/.agent-session-inspector/hexagon/<run-id>.json",
     hermes: "~/.hermes altında SQLite (state.db): oturumlar ve mesajları satırlar halinde.",
   },
 

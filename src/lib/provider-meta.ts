@@ -70,6 +70,15 @@ export const PROVIDER_STYLES: Record<ProviderId, ProviderStyle> = {
       "border-violet-300 bg-violet-100 text-violet-800 dark:border-violet-900 dark:bg-violet-950/60 dark:text-violet-300",
     dotCls: "bg-violet-500",
   },
+  hexagon: {
+    id: "hexagon",
+    label: "Hexagon",
+    shortLabel: "Hexagon",
+    rootDir: "~/.agent-session-inspector/hexagon",
+    badgeCls:
+      "border-slate-300 bg-slate-100 text-slate-800 dark:border-slate-900 dark:bg-slate-950/60 dark:text-slate-300",
+    dotCls: "bg-slate-500",
+  },
   hermes: {
     id: "hermes",
     label: "Hermes Agent",
@@ -106,6 +115,7 @@ export const PROVIDER_ORDER: ProviderId[] = [
   "cowork",
   "codex",
   "opencode",
+  "hexagon",
   "hermes",
   "gemini",
   "cursor",

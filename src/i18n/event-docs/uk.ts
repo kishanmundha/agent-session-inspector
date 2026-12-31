@@ -81,6 +81,7 @@ export const uk: EventDocs = {
       "SQLite (opencode.db): рядки session, message і part, кожен зберігає вміст у JSON-стовпці.",
     cursor:
       "Сховища SQLite у ~/.cursor/projects, де розмова зберігається рядками bubble: 1 — користувач, 2 — агент.",
+    hexagon: "~/.agent-session-inspector/hexagon/<run-id>.json",
     hermes: "SQLite (state.db) у ~/.hermes: сесії та їхні повідомлення у вигляді рядків.",
   },
 

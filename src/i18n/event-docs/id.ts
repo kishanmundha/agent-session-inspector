@@ -81,6 +81,7 @@ export const id: EventDocs = {
       "SQLite (opencode.db): baris session, message dan part, masing-masing menyimpan kontennya di kolom JSON.",
     cursor:
       "Penyimpanan SQLite di ~/.cursor/projects, menyimpan percakapan sebagai baris bubble: 1 untuk pengguna, 2 untuk agen.",
+    hexagon: "~/.agent-session-inspector/hexagon/<run-id>.json",
     hermes: "SQLite (state.db) di ~/.hermes: sesi dan pesannya sebagai baris.",
   },
 
